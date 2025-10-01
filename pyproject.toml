@@ -1,0 +1,13 @@
+[project]
+name = "principles-of-building-ai-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.27",
+    "langgraph>=0.6.8",
+    "numpy>=2.3.3",
+    "pandas>=2.3.3",
+    "torch>=2.8.0",
+]
