@@ -1,0 +1,1 @@
+Multi-agent systems cover the coordination aspects of bringing agents into production. The problems often involve a significant amount of organizational design!

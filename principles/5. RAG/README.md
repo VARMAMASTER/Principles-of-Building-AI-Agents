@@ -1,0 +1,1 @@
+Retrieval-Augmented Generation (RAG), covers a common pattern of LLM-driven search. RAG helps you search through large corpuses of (typically proprietary) information in order to send the relevant bits to any particular LLM call.

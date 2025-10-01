@@ -1,0 +1,1 @@
+Building an Agent introduces a key building block of AI development. Agents are a layer on top of LLMs: they can execute code, store and access memory, and communicate with other agents. Chatbots are typically powered by agents.

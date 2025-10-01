@@ -1,0 +1,1 @@
+Note that we don’t talk about traditional machine learning (ML) topics like reinforcement learning, training models, and fine-tuning. Today most AI applications only need to use LLMs, rather than build them.
